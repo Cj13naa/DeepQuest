@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ad-deepquest"
+version = "0.1.0"
+description = "Alzheimer's disease research workflow using AgentScope 2"
+requires-python = ">=3.11"
+dependencies = [
+  "agentscope==2.0.5",
+  "httpx",
+  "numpy",
+  "openai",
+  "openai-agents>=0.18.1",
+  "pandas",
+  "PyMuPDF>=1.26",
+  "pydantic>=2",
+  "python-dotenv",
+  "PyYAML",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+evidence = [
+  "adapters==1.3.0",
+  "torch",
+  "transformers",
+]
+dev = [
+  "pytest>=8",
+  "pytest-asyncio",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ad_deepquest"]
+
+[tool.hatch.build]
+include = ["src/ad_deepquest/prompts/**/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
