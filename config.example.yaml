@@ -1,0 +1,80 @@
+paths:
+  source_reviews_dir: 
+  finding_papers_dir: 
+  oasis_tables_dir: 
+  image_root: 
+  preprocessed_image_root: 
+  medical_model_library_path: 
+  data_summary_path: null
+  limitation_result_path: null
+  runs_dir: 
+  data_resume_dir: 
+  research_builds_dir: 
+  evidence_corpus_dir: 
+
+gateway:
+  base_url: 
+  api_key_env: 
+
+models:
+  limitation_reader: &model
+    model: configured-by-user
+    context_size: 128000
+    max_output_tokens: 6000
+    temperature: 0
+    reasoning_effort: medium
+    timeout_seconds: 900
+  limitation_reconciliation: *model
+  hypothesis_generation: *model
+  hypothesis_ranking: *model
+  research_agent: *model
+  audit_agent: *model
+  codex: *model
+  evidence_reader: *model
+  evidence_auditor:
+    <<: *model
+    model: gpt-5.6-luna
+    reasoning_effort: high
+
+pdf_reader:
+  input_mode: inline
+
+prompts:
+  language: en
+
+workflow:
+  top_k: 5
+  only_run_top_k: false
+  max_hypotheses_per_limitation: 5
+  ranking_rounds: 100
+  ranking_seed: 2024
+  ranking_concurrency: 5
+  ranking_k_factor: 32
+  max_scientific_followups: 2
+  technical_retry_limit: 3
+  api_retry_limit: 3
+  experiment_task_concurrency: 3
+  extraction_concurrency: 4
+  preprocessing_concurrency: 2
+  evidence_retrieval_top_n: 16
+  evidence_corpus_id: null
+  research_build_id: null
+
+agentscope:
+  max_iters: 12
+  structured_output_grace_iters: 5
+  context_trigger_ratio: 0.8
+  context_reserve_ratio: 0.1
+  tool_result_limit: 12000
+
+retry:
+  initial_delay_seconds: 1
+  max_delay_seconds: 60
+
+specter2:
+  base_model: ./weight/specter2_base
+  paper_adapter: ./weight/specter2_proximity
+  query_adapter: ./weight/specter2_adhoc_query
+  max_tokens: 512
+  batch_size: 16
+  device: auto
