@@ -91,7 +91,7 @@ The dataset, review papers, finding papers, SPECTER2 weights, and model/API acce
 | `hypothesis_ranking` | `gpt-5.6-luna` |
 | `research_agent` | `gpt-5.6-sol` |
 | `audit_agent` | `gpt-5.6-sol` |
-| `codex` | `gpt-5.6-luna-cdx` |
+| `codex` | `gpt-5.6-luna` |
 | `evidence_reader` | `gpt-5.6-luna` |
 | `evidence_auditor` | `gpt-5.6-luna` |
 
