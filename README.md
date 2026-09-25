@@ -81,8 +81,22 @@ Copy `config.example.yaml` to `config.yaml` and fill in the required paths and m
 
 The dataset, review papers, finding papers, SPECTER2 weights, and model/API access are external inputs and are not included in this repository. Obtain any controlled data through its provider and follow the applicable access terms. Set `specter2.base_model`, `paper_adapter`, and `query_adapter` to your local weights before building or auditing an evidence corpus.
 
-### Run the stages
+### Agent models
 
+| Agent role | Model |
+| --- | --- |
+| `limitation_reader` | `gpt-5.6-luna` |
+| `limitation_reconciliation` | `gpt-5.6-luna` |
+| `hypothesis_generation` | `gpt-5.6-luna` |
+| `hypothesis_ranking` | `gpt-5.6-luna` |
+| `research_agent` | `gpt-5.6-sol` |
+| `audit_agent` | `gpt-5.6-sol` |
+| `codex` | `gpt-5.6-luna-cdx` |
+| `evidence_reader` | `gpt-5.6-luna` |
+| `evidence_auditor` | `gpt-5.6-luna` |
+
+### Run the stages
+D:\桌面\项目\ai4s\DeepQuest\README.md
 After configuring `config.yaml`, the repository entry points are:
 
 ```bash
