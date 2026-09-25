@@ -6,7 +6,9 @@
 <img src="assets/fig_1.svg" width="90%">
 </p>
 
-**Figure 1: Overview of the DeepQuest framework for automated AD research.**
+<p align="center">
+<b>Figure 1: Overview of the DeepQuest framework for automated AD research.</b>
+</p>
 
 ## Workflow
 
@@ -23,7 +25,9 @@ The evidence audit is a separate command-line stage after experiment execution. 
 <img src="assets/fig_2.svg" width="90%">
 </p>
 
-**Figure 2: Achitecture of DeepQuest.**
+<p align="center">
+<b>Figure 2: Achitecture of DeepQuest.</b>
+</p>
 
 ## Reported results
 
@@ -33,19 +37,25 @@ The accompanying manuscript reports 42 data-feasible hypotheses from OASIS-3. De
 <img src="assets/fig_3.svg" width="80%">
 </p>
 
-**Figure 3: Hypothesis quality evaluation.**
+<p align="center">
+<b>Figure 3: Hypothesis quality evaluation.</b>
+</p>
 
 <p align="center">
 <img src="assets/fig_4.svg" width="80%">
 </p>
 
-**Figure 4: Representative case studies discovered by DeepQuest.**
+<p align="center">
+<b>Figure 4: Representative case studies discovered by DeepQuest.</b>
+</p>
 
 <p align="center">
 <img src="assets/table_1.png" width="90%">
 </p>
 
-**Table 1: Representative case studies discovered by DeepQuest.**
+<p align="center">
+<b>Table 1: Representative case studies discovered by DeepQuest.</b>
+</p>
 
 ## Repository contents
 
