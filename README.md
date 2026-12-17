@@ -27,11 +27,7 @@ The evidence audit is a separate command-line stage after experiment execution. 
 
 <p align="center">
 <b>Figure 2: Architecture of DeepQuest.</b>
-</p>
-
-## Reported results
-
-The accompanying manuscript reports 42 data-feasible hypotheses from OASIS-3. DeepQuest exceeded the strongest baseline in 14 of 15 evaluator–dimension comparisons of hypothesis quality. Its complete experimental pipeline produced claims classified as candidate new discovery or extension for 40 of 42 tasks (95.24%) under the paper's evidence-audit protocol. 
+</p> 
 
 ## Repository contents
 
